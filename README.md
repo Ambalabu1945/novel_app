@@ -1,16 +1,11 @@
-# mynovel_app
+Novel App – Flutter-Based Novel Reading Application (Personal Project)
 
-A new Flutter project.
+a. Mengeksplorasi pengembangan aplikasi membaca novel berbasis mobile menggunakan Flutter dan bahasa pemrograman Dart.
 
-## Getting Started
+b. Menyusun struktur aplikasi secara modular dengan pemisahan halaman, model data, utilitas, dan reusable widgets.
 
-This project is a starting point for a Flutter application.
+c. Mengembangkan struktur antarmuka untuk fitur beranda, detail novel, pembaca, favorit, riwayat membaca, login, dan registrasi.
 
-A few resources to get you started if this is your first Flutter project:
+d. Mengimplementasikan Material Design 3 dengan tema dark mode serta melakukan kustomisasi komponen antarmuka.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+e. Mengintegrasikan Shared Preferences untuk mendukung penyimpanan sesi pengguna secara lokal.
